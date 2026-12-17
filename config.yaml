@@ -1,34 +1,30 @@
 schema_version: 2
-
 corpus:
-  name: "claudecodebook"
-  display_name: "Claude Code Book"
+  name: claudecodebook
+  display_name: Claude Code Book
   keywords:
-    - "claude code"
-    - "claude code book"
-    - "claude code from source"
-    - "cc from source"
+    - claude code
+    - claude code book
+    - claude code from source
+    - cc from source
   created_at: "2026-04-03T12:00:00Z"
-
 sources:
-  - id: "claude-code-from-source"
-    type: "git"
-    repo_url: "https://github.com/alejandrobalderas/claude-code-from-source"
-    repo_owner: "alejandrobalderas"
-    repo_name: "claude-code-from-source"
-    branch: "main"
-    docs_root: "book/"
-    last_commit_sha: "58c4d45489dfb38604d48b136f99d2a554f01acf"
-    last_indexed_at: "2026-04-03T12:00:00Z"
-
+  - id: claude-code-from-source
+    type: git
+    repo_url: https://github.com/alejandrobalderas/claude-code-from-source
+    branch: main
+    docs_root: book/
+    last_commit_sha: a6d5e452a8e0dd925c22c407c84611b1994562eb
+    last_indexed_at: "2026-12-17T11:51:43Z"
+    repo_owner: alejandrobalderas
+    repo_name: claude-code-from-source
 index:
-  format: "markdown"
-  last_updated_at: "2026-04-03T12:00:00Z"
-
+  format: markdown
+  last_updated_at: "2026-12-17T11:51:43Z"
 settings:
   include_patterns:
-    - "**/*.md"
-    - "**/*.mdx"
+    - '**/*.md'
+    - '**/*.mdx'
   exclude_patterns:
-    - "**/_*.md"
-    - "**/_snippets/**"
+    - '**/_*.md'
+    - '**/_snippets/**'
